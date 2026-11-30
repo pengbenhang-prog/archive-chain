@@ -1,0 +1,19 @@
+{
+ "total": 1000,
+ "verified": 1000,
+ "failed": 0,
+ "seconds": 21.9,
+ "supply_sum": 84063000000,
+ "uniqueness": {
+  "name": {"count": 1000, "unique": 1000},
+  "symbol": {"count": 1000, "unique": 1000},
+  "address": {"count": 1000, "unique": 1000},
+  "genesis_hash": {"count": 1000, "unique": 1000},
+  "archive_slice_hash": {"count": 1000, "unique": 1000}
+ },
+ "anchor": {
+  "scheme": "sha256-merkle over sorted genesis hashes",
+  "root": "b4d94a7f5e74d802f43993451c6cf587b4b0bf2815e5f4528de227bf41ef7567",
+  "count": 1000
+ }
+}
