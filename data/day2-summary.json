@@ -1,0 +1,10 @@
+{
+ "day": 2,
+ "id_range": [1001, 2000],
+ "chains": 1000,
+ "generation_seconds": 168,
+ "verification": {"checked": 1000, "passed": 1000, "failed": 0, "seconds": 24.6},
+ "supply_sum": 83937000000,
+ "cumulative": {"chains": 2000, "supply_sum": 168000000000, "unique_across_batches": {"name": 2000, "symbol": 2000, "address": 2000, "genesis_hash": 2000, "archive_slice_hash": 2000}},
+ "note": "181 fragment fingerprints collided with day one and were re-mined on alternate slices before verification."
+}
